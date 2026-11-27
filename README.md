@@ -1,3 +1,35 @@
+# Mathematical Functions in Neural Networks
+
+An educational overview of mathematical foundations for neural networks, focusing on activation functions, loss functions, optimization and gradient descent.
+
+**[Read the original Jupyter notebook](NN_f_Article.ipynb)**
+
+## Topics
+
+- Activation functions and nonlinear transformations
+- Loss functions and learning objectives
+- Optimization algorithms and gradient descent
+- Mathematical equations underlying neural networks
+
+## Intended audience
+
+Students of mathematics, data science and machine learning who want to connect neural network concepts with mathematical notation.
+
+## Getting started
+
+Open the notebook directly on GitHub, or clone the repository and use Jupyter locally.
+
+```bash
+git clone https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks.git
+cd Mathematical-Functions-in-Neural-Networks
+python -m pip install jupyter
+jupyter notebook
+```
+
+Additional dependencies may be needed to run individual cells.
+
+## Original article introduction
+
 # Mathematical-Functions-in-Neural-Networks
 The primary objective of this paper is to explore and analyze the essential mathematical functions and equations that underpin neural networks
 
