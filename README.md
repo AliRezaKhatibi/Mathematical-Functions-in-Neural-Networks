@@ -67,3 +67,5 @@ and more in : [NN_f_Article.ipynb](https://github.com/AliRezaKhatibi/Mathematica
 ## Numerical implementation notes
 
 For logits `z`, compute softmax after subtracting `max(z)` to avoid exponential overflow. This leaves the normalized probabilities unchanged. For cross-entropy, prefer a library function that accepts logits and evaluates log-softmax internally instead of taking the logarithm of rounded probabilities. The binary logistic loss can be expressed as `max(z, 0) - z*y + log1p(exp(-abs(z)))` for binary target `y`. These equivalent forms improve floating-point stability without changing the mathematical objectives.
+
+Run the dependency-free [numerical example](examples/stable_losses.py) with `python examples/stable_losses.py`. It checks extreme logits, normalization, shift invariance and invalid inputs.
