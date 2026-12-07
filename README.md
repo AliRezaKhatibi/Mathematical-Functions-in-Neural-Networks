@@ -4,6 +4,10 @@ An educational overview of mathematical foundations for neural networks, focusin
 
 **[Read the original Jupyter notebook](NN_f_Article.ipynb)**
 
+## Companion notebooks
+
+The original article is accompanied by nine numbered notebooks: [001](codes/Code_001.ipynb) · [002](codes/Code_002.ipynb) · [003](codes/Code_003.ipynb) · [004](codes/Code_004.ipynb) · [005](codes/Code_005.ipynb) · [006](codes/Code_006.ipynb) · [007](codes/Code_007.ipynb) · [008](codes/Code_008.ipynb) · [009](codes/Code_009.ipynb). Their filenames are preserved; inspect each notebook for its individual topic and requirements. Checkpoint copies are not part of this reading list.
+
 ## Topics
 
 - Activation functions and nonlinear transformations
