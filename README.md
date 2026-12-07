@@ -34,26 +34,26 @@ Additional dependencies may be needed to run individual cells.
 
 ## Original article introduction
 
-# Mathematical-Functions-in-Neural-Networks
+### Article objective
 The primary objective of this paper is to explore and analyze the essential mathematical functions and equations that underpin neural networks
 
-# <font color='green'>**Mathematical Functions and Equations in Neural Networks: A Comprehensive Overview**</font>
+### Mathematical Functions and Equations in Neural Networks: A Comprehensive Overview
 
 
 
-# Table of Contents:
+#### Article outline
 
 1. Introduction
 2. Importance of Mathematical Functions in Neural Networks
 3. Key Mathematical Functions in Neural Networks
-A. Activation Functions
-B. Loss Functions
-C. Optimization Algorithms
+   - Activation Functions
+   - Loss Functions
+   - Optimization Algorithms
 4. Mathematical Equations in Neural Networks
 5. Gradient Descent and Its Variants
 6. Conclusion
 
-# Introduction
+#### Introduction
 Neural networks are computational systems inspired by the structure and functioning of the
 human brain. These networks consist of processing units called neurons, which are
 connected in layers. Each neuron receives inputs, applies an activation function, and
