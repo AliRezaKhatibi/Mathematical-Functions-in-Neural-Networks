@@ -63,3 +63,7 @@ requiring precise programming. For this reason, neural networks have become one 
 main tools in artificial intelligence and machine learning research.
 and more in : [NN_f_Article.ipynb](https://github.com/AliRezaKhatibi/Mathematical-Functions-in-Neural-Networks/blob/942dd3fb45634009e6641662f95ee123cfa90757/NN_f_Article.ipynb)
 
+
+## Numerical implementation notes
+
+For logits `z`, compute softmax after subtracting `max(z)` to avoid exponential overflow. This leaves the normalized probabilities unchanged. For cross-entropy, prefer a library function that accepts logits and evaluates log-softmax internally instead of taking the logarithm of rounded probabilities. The binary logistic loss can be expressed as `max(z, 0) - z*y + log1p(exp(-abs(z)))` for binary target `y`. These equivalent forms improve floating-point stability without changing the mathematical objectives.
